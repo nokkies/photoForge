@@ -35,8 +35,8 @@ base64 = "0.23"
 schemars = "1"
 getrandom = { workspace = true }
 # HMAC-SHA256 for the control channel's challenge authentication: the token never crosses the wire (NV-6).
-hmac = "0.12"
-sha2 = "0.10"
+hmac = "0.13"
+sha2 = "0.11"
 cap-std = "4"
 clap = { workspace = true }
 # The suite's AI-MCP flag and the ArtCraft Launcher's agents switch (the one consent for agents).
@@ -45,7 +45,7 @@ craft-ai-agents = { workspace = true }
 
 # Optional native GPU rendering backend
 photocraft-gpu = { workspace = true, optional = true }
-wgpu = { version = "30", default-features = false, features = ["std", "wgsl"], optional = true }
+wgpu = { version = "31", default-features = false, features = ["std", "wgsl"], optional = true }
 pollster = { version = "1", optional = true }
 
 [dev-dependencies]
